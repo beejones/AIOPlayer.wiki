@@ -1,11 +1,9 @@
 The master playlist master.asx contains a reference to the channels playlist:
 
 `
-   <ENTRY> 
-       <TITLE>channels</TITLE> 
-
-       <REF HREF = ".\SamplePlaylists\tv.asx" /> 
-
+   <ENTRY>        
+     <TITLE>channels</TITLE> 
+     <REF HREF = ".\SamplePlaylists\tv.asx" /> 
    </ENTRY> 
 `
 
