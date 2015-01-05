@@ -1,35 +1,23 @@
 This is an example of a master.asx playlist.  
 
-`<ASX version = "3.0">      
+`
+<ASX version = "3.0">      
    <ABSTRACT>All in one player master playlist</ABSTRACT>     
    <TITLE>All in one player master playlist</TITLE>      
    <AUTHOR>beejones</AUTHOR>      
    <ENTRY>      
-
       <TITLE>default</TITLE>     
-
       <REF HREF = ".\SamplePlaylists\default.asx"/>      
-
    </ENTRY>     
-
    <ENTRY>   
-
       <TITLE>channels</TITLE>   
-
       <REF HREF = ".\SamplePlaylists\tv.asx" />   
-
    </ENTRY>   
-
    <ENTRY>    
-
       <TITLE>homecontrol</TITLE>    
-
       <REF HREF =  ".\SamplePlaylists\homecontrol.asx" />      
-
    </ENTRY>     
-
 </ASX>     
-
 `        
 
 The settings file needs to point to this master playlist via the setting:    
